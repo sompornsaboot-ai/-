@@ -1,0 +1,7 @@
+{
+  "name": "โครงการก่อสร้างบ้านครอบครัวสาบุตร",
+  "description": "A comprehensive construction progress and financial management dashboard for tracking GHB loan disbursements and contractor payments.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
